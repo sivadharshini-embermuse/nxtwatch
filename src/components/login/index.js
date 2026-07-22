@@ -15,7 +15,7 @@ import {
   ErrorMsg,
 } from './styledComponents'
 
-class login extends Component {
+class Login extends Component {
   state = {
     username: '',
     password: '',
@@ -136,4 +136,4 @@ class login extends Component {
   }
 }
 
-export default login
+export default Login
